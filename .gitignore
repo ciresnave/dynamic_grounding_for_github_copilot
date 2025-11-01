@@ -1,0 +1,52 @@
+# Rust
+/target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+*.profraw
+default_*.profraw
+
+# VS Code Extension
+.vscode/
+*.vsix
+vscode-extension/node_modules/
+vscode-extension/out/
+vscode-extension/dist/
+vscode-extension/.vscode-test/
+vscode-extension/package-lock.json
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Secrets (never commit API keys)
+.env
+.env.local
+.env.*
+**/gemini_api_key*
+**/*secret*
+**/*token*
+**/*credential*
+**/.mcp.json
+mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Test artifacts
+test-output/
+coverage/
+*.profdata
+*.profraw
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+*.exe
